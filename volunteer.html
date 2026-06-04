@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Our Team | She Can Foundation</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- --- NAVIGATION HEADER --- -->
+    <header id="header" class="scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-link">
+                <img src="assets/logo.png" alt="She Can Foundation Logo" class="logo-img">
+                <span class="logo-text">She Can <span>Foundation</span></span>
+            </a>
+            
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="certificate.html">Certificate</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="volunteer.html" class="active">Volunteer</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme">
+                    <i class="fas fa-moon moon-icon"></i>
+                    <i class="fas fa-sun sun-icon"></i>
+                </button>
+                <a href="donate.html" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Donate Now</a>
+                <button class="hamburger" id="hamburger-menu" aria-label="Open navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- --- MAIN CONTENT --- -->
+    <main style="padding-top: 80px;">
+        <!-- Page Header -->
+        <section class="section section-light" style="text-align: center; padding: 60px 0; background: linear-gradient(to bottom, rgba(255, 77, 48, 0.05) 0%, transparent 100%);">
+            <div class="container">
+                <h1 style="font-size: 3rem; margin-bottom: 12px;" class="reveal">Make an Impact With Us</h1>
+                <p style="color: var(--color-primary); font-family: var(--font-serif); font-style: italic; font-size: 1.3rem;" class="reveal" style="transition-delay: 0.1s;">"Be it Money, Skill or Your Time"</p>
+            </div>
+        </section>
+
+        <!-- Volunteer Info & Multi-Step Wizard -->
+        <section class="section">
+            <div class="container">
+                <div class="volunteer-grid">
+                    
+                    <!-- Left Side: Copy and Details -->
+                    <div class="volunteer-info reveal">
+                        <h3>Join Our Team</h3>
+                        <p>"Join our team and make a difference in the lives of women in need. At She Can Foundation, we are committed to creating positive change and empowering women in communities across the globe. By joining our team, you will have the opportunity to contribute your time, skills, and ideas to help make a real impact in the lives of women. Whether you are passionate about education, health, or providing support during times of crisis, there is a place for you on our team. Join us today and be a part of an organization that is dedicated to creating a more equitable society, one woman at a time."</p>
+                        
+                        <img src="assets/collage9.png?v=2" alt="She Can Foundation Volunteer Support Distribution" style="width: 100%; height: 280px; object-fit: cover; border-radius: var(--border-radius-sm); margin: 20px 0; border: 1px solid var(--glass-border);">
+                        
+                        <div class="skills-guide">
+                            <h4 style="margin-bottom: 16px; font-size: 1.25rem;"><i class="fas fa-cubes" style="color: var(--color-primary);"></i> How You Can Support</h4>
+                            <div class="skill-guide-item">
+                                <div class="skill-number">1</div>
+                                <div>
+                                    <div class="skill-guide-title">Sponsor Financially (Money)</div>
+                                    <div class="skill-guide-desc">Fund sanitary kits and dignity packs. Every ₹300 protects 3 girls' education for a month.</div>
+                                </div>
+                            </div>
+                            <div class="skill-guide-item" style="margin-top: 12px;">
+                                <div class="skill-number">2</div>
+                                <div>
+                                    <div class="skill-guide-title">Share Your Professional Talents (Skill)</div>
+                                    <div class="skill-guide-desc">Mentor girls, teach vocational skills, design marketing resources, or support administrative tasks.</div>
+                                </div>
+                            </div>
+                            <div class="skill-guide-item" style="margin-top: 12px;">
+                                <div class="skill-number">3</div>
+                                <div>
+                                    <div class="skill-guide-title">Direct Volunteering (Time)</div>
+                                    <div class="skill-guide-desc">Help run menstrual health workshops, distribute kits, and manage campaigns at village school sites.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: Dynamic Form Wizard -->
+                    <div class="glass-card wizard-card reveal" style="transition-delay: 0.1s;">
+                        <!-- Progress Indicator -->
+                        <div class="wizard-steps">
+                            <div class="step-indicator active" data-step="1">1</div>
+                            <div class="step-indicator" data-step="2">2</div>
+                            <div class="step-indicator" data-step="3">3</div>
+                            <div class="step-indicator" data-step="4"><i class="fas fa-check"></i></div>
+                        </div>
+
+                        <!-- Form Wrapper -->
+                        <form id="volunteer-form">
+                            <!-- Hidden input to store selection from step 1 -->
+                            <input type="hidden" id="contribution-choice" name="contributionChoice" value="">
+
+                            <!-- Step 1: Option Selection -->
+                            <div class="wizard-step-content active" id="step-1">
+                                <h3 class="wizard-step-title"><i class="fas fa-hand-holding-heart" style="color: var(--color-primary);"></i> How would you like to contribute?</h3>
+                                <p style="color: var(--color-gray); margin-bottom: 24px; font-size: 0.95rem;">Select your primary method of support to open the appropriate channel.</p>
+                                <div class="form-options-grid">
+                                    <div class="option-select-btn" data-option="Money">
+                                        <i class="fas fa-hand-holding-dollar" style="font-size: 1.8rem; margin-bottom: 12px; display: block; color: var(--color-primary);"></i>
+                                        Money (Sponsor)
+                                    </div>
+                                    <div class="option-select-btn" data-option="Skill">
+                                        <i class="fas fa-laptop-code" style="font-size: 1.8rem; margin-bottom: 12px; display: block; color: var(--color-primary);"></i>
+                                        Skill (Mentorship/Design)
+                                    </div>
+                                    <div class="option-select-btn" data-option="Time">
+                                        <i class="fas fa-clock" style="font-size: 1.8rem; margin-bottom: 12px; display: block; color: var(--color-primary);"></i>
+                                        Time (Field Work)
+                                    </div>
+                                </div>
+                                <div class="wizard-nav" style="justify-content: flex-end;">
+                                    <button type="button" class="btn btn-primary btn-next" style="padding: 10px 24px;">Continue <i class="fas fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+
+                            <!-- Step 2: Personal Details -->
+                            <div class="wizard-step-content" id="step-2">
+                                <h3 class="wizard-step-title"><i class="fas fa-user" style="color: var(--color-primary);"></i> Personal Profile</h3>
+                                <p style="color: var(--color-gray); margin-bottom: 24px; font-size: 0.95rem;">Enter your contact information so our team can follow up.</p>
+                                <div class="payment-form-group">
+                                    <input type="text" id="vol-name" placeholder="Your Full Name" class="form-input" required>
+                                    <input type="email" id="vol-email" placeholder="Your Email Address" class="form-input" required>
+                                    <input type="tel" id="vol-phone" placeholder="Phone Number (e.g. +91 98765 43210)" class="form-input" required>
+                                </div>
+                                <div class="wizard-nav">
+                                    <button type="button" class="btn btn-secondary btn-prev" style="padding: 10px 24px;"><i class="fas fa-arrow-left"></i> Back</button>
+                                    <button type="button" class="btn btn-primary btn-next" style="padding: 10px 24px;">Continue <i class="fas fa-arrow-right"></i></button>
+                                </div>
+                            </div>
+
+                            <!-- Step 3: Message / Skills Pitch -->
+                            <div class="wizard-step-content" id="step-3">
+                                <h3 class="wizard-step-title"><i class="fas fa-envelope-open-text" style="color: var(--color-primary);"></i> Tell Us More</h3>
+                                <p style="color: var(--color-gray); margin-bottom: 24px; font-size: 0.95rem;">Briefly describe how you want to share your skills/time, or list any specific questions.</p>
+                                <div class="payment-form-group">
+                                    <textarea id="vol-message" placeholder="e.g. I am a Graphic Designer and would like to design brochures; or I want to volunteer in weekend village camps." class="form-input" style="min-height: 140px; resize: none;"></textarea>
+                                </div>
+                                <div class="wizard-nav">
+                                    <button type="button" class="btn btn-secondary btn-prev" style="padding: 10px 24px;"><i class="fas fa-arrow-left"></i> Back</button>
+                                    <button type="button" class="btn btn-primary btn-next" style="padding: 10px 24px;">Submit Application <i class="fas fa-check"></i></button>
+                                </div>
+                            </div>
+
+                            <!-- Step 4: Success Message -->
+                            <div class="wizard-step-content" id="step-4">
+                                <div class="wizard-success">
+                                    <div class="success-icon"><i class="fas fa-circle-check"></i></div>
+                                    <h3 style="font-size: 1.5rem; margin-bottom: 12px;">Application Received!</h3>
+                                    <p style="color: var(--color-gray); margin-bottom: 24px; line-height: 1.6;">Thank you for stepping forward to support. Your details have been submitted. Reeta Mishra or a senior team representative from the She Can Foundation will contact you via email shortly.</p>
+                                    <button type="button" onclick="window.location.reload();" class="btn btn-outline-primary" style="padding: 10px 24px;">Submit Another Application</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- --- FOOTER --- -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo-link" style="margin-bottom: 20px; display: inline-flex;">
+                        <img src="assets/logo.png" alt="She Can Logo" class="logo-img">
+                        <span class="logo-text">She Can</span>
+                    </a>
+                    <p>A registered non-governmental organization under the Indian Society Act, 1860, dedicated to empowering women, improving menstrual hygiene, and ensuring equal opportunities globally.</p>
+                </div>
+                <div>
+                    <h4 class="footer-section-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="certificate.html">Certificate</a></li>
+                        <li><a href="donate.html">Donate Now</a></li>
+                        <li><a href="volunteer.html">Volunteer / Join Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-section-title">Support Campaign</h4>
+                    <ul class="footer-links">
+                        <li><a href="donate.html">Menstrual Hygiene</a></li>
+                        <li><a href="donate.html">Sponsor a Girl</a></li>
+                        <li><a href="donate.html">Classroom Support</a></li>
+                        <li><a href="volunteer.html">Share a Skill</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-section-title">Get In Touch</h4>
+                    <ul class="footer-links" style="gap: 8px;">
+                        <li><i class="fas fa-envelope" style="color: var(--color-primary); margin-right: 8px;"></i> <a href="mailto:president@shecanfoundation.org" style="font-size: 0.9rem;">president@shecanfoundation.org</a></li>
+                        <li><i class="fas fa-phone" style="color: var(--color-primary); margin-right: 8px;"></i> <span style="font-size: 0.9rem;">+91-8283841830</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>&copy; 2026 She Can Foundation. Registered NGO under the Indian Society Act, 1860. All Rights Reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

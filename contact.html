@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | She Can Foundation</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- --- NAVIGATION HEADER --- -->
+    <header id="header" class="scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-link">
+                <img src="assets/logo.png" alt="She Can Foundation Logo" class="logo-img">
+                <span class="logo-text">She Can <span>Foundation</span></span>
+            </a>
+            
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="certificate.html">Certificate</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="volunteer.html">Volunteer</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme">
+                    <i class="fas fa-moon moon-icon"></i>
+                    <i class="fas fa-sun sun-icon"></i>
+                </button>
+                <a href="donate.html" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.9rem;">Donate Now</a>
+                <button class="hamburger" id="hamburger-menu" aria-label="Open navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- --- MAIN CONTENT --- -->
+    <main style="padding-top: 80px;">
+        <!-- Page Header -->
+        <section class="section section-light" style="text-align: center; padding: 60px 0; background: linear-gradient(to bottom, rgba(255, 77, 48, 0.05) 0%, transparent 100%);">
+            <div class="container">
+                <h1 style="font-size: 3rem; margin-bottom: 12px;" class="reveal">Get in Touch</h1>
+                <p style="color: var(--color-primary); font-family: var(--font-serif); font-style: italic; font-size: 1.3rem;" class="reveal" style="transition-delay: 0.1s;">"We are here to answer your questions and connect with you."</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section">
+            <div class="container">
+                <div class="contact-grid">
+                    
+                    <!-- Left Column: Contact info card -->
+                    <div class="glass-card contact-info-card reveal">
+                        <h3 class="contact-info-title text-primary-gradient">Contact Information</h3>
+                        <div class="contact-detail-list">
+                            
+                            <div class="contact-detail-item">
+                                <div class="contact-item-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <div class="contact-item-label">Email Us</div>
+                                    <a href="mailto:president@shecanfoundation.org" class="contact-item-value">president@shecanfoundation.org</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="contact-item-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <div class="contact-item-label">Call President Office</div>
+                                    <div class="contact-item-value">+91- 8283841830</div>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="contact-item-icon">
+                                    <i class="fas fa-certificate"></i>
+                                </div>
+                                <div>
+                                    <div class="contact-item-label">Registered Office Status</div>
+                                    <div class="contact-item-value" style="font-size: 0.95rem;">Registered under the Indian Society Act, 1860. Commited to public audits.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Media Handles -->
+                        <div class="contact-socials">
+                            <a href="https://www.instagram.com/shecanfoundation.ngo/" target="_blank" class="social-circle-btn" aria-label="Instagram Profile">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/company/shecanfoundation/" target="_blank" class="social-circle-btn" aria-label="LinkedIn Page">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Interactive Contact Form -->
+                    <div class="glass-card contact-form-card reveal" style="transition-delay: 0.1s;">
+                        <h3 class="contact-form-title">Send a Message</h3>
+                        <form class="contact-form">
+                            <div class="form-group-row">
+                                <input type="text" id="contact-name" placeholder="Your Name" class="form-input" required>
+                                <input type="email" id="contact-email" placeholder="Your Email Address" class="form-input" required>
+                            </div>
+                            <div class="form-group-row">
+                                <input type="tel" id="contact-phone" placeholder="Phone Number (e.g. +91 98765 43210)" class="form-input" required>
+                                <input type="text" id="contact-subject" placeholder="Subject" class="form-input" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="contact-message" placeholder="Write your message details..." class="form-input" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                Send Message <i class="fas fa-paper-plane" style="margin-left: 8px;"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- --- FOOTER --- -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo-link" style="margin-bottom: 20px; display: inline-flex;">
+                        <img src="assets/logo.png" alt="She Can Logo" class="logo-img">
+                        <span class="logo-text">She Can</span>
+                    </a>
+                    <p>A registered non-governmental organization under the Indian Society Act, 1860, dedicated to empowering women, improving menstrual hygiene, and ensuring equal opportunities globally.</p>
+                </div>
+                <div>
+                    <h4 class="footer-section-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="certificate.html">Certificate</a></li>
+                        <li><a href="donate.html">Donate Now</a></li>
+                        <li><a href="volunteer.html">Volunteer / Join Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-section-title">Support Campaign</h4>
+                    <ul class="footer-links">
+                        <li><a href="donate.html">Menstrual Hygiene</a></li>
+                        <li><a href="donate.html">Sponsor a Girl</a></li>
+                        <li><a href="donate.html">Classroom Support</a></li>
+                        <li><a href="volunteer.html">Share a Skill</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-section-title">Get In Touch</h4>
+                    <ul class="footer-links" style="gap: 8px;">
+                        <li><i class="fas fa-envelope" style="color: var(--color-primary); margin-right: 8px;"></i> <a href="mailto:president@shecanfoundation.org" style="font-size: 0.9rem;">president@shecanfoundation.org</a></li>
+                        <li><i class="fas fa-phone" style="color: var(--color-primary); margin-right: 8px;"></i> <span style="font-size: 0.9rem;">+91-8283841830</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>&copy; 2026 She Can Foundation. Registered NGO under the Indian Society Act, 1860. All Rights Reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
